@@ -18,7 +18,7 @@ Side notes:
 * The entity class need not be a top-level class.
 * All entity's fields must have public getters and setters.
 7) Different schemas may be involved, we should consider it for future features that are optional for now.
-8) To be able to use persistence.xml and Persistence class we have to implement PersistenceProvider interface
+8) To be able to use persistence.xml and Persistence class we have to implement [PersistenceProvider](https://docs.oracle.com/javaee/7/api/javax/persistence/spi/PersistenceProvider.html) interface
 9) Connection pool support is conducted via ConnectionProvider interface
 10) SQL dialect differences: 
 * [https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version](https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version)
