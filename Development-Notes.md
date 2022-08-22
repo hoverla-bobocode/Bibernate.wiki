@@ -20,7 +20,9 @@ Side notes:
 7) Different schemas may be involved, we should consider it for future features that are optional for now.
 8) To be able to use persistence.xml and Persistence class we have to implement PersistenceProvider interface
 9) Connection pool support is conducted via ConnectionProvider interface
-10) [SQL dialect differences](https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version)
+10) SQL dialect differences: 
+* [https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version](https://en.wikibooks.org/wiki/SQL_Dialects_Reference/Print_version)
+* [https://troels.arvin.dk/db/rdbms/](https://troels.arvin.dk/db/rdbms/)
 
 
 
