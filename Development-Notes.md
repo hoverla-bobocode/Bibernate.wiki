@@ -1,5 +1,5 @@
 1) Integrates with [H2](https://www.h2database.com/html/main.html)
-2) Implements JPA
+2) Implements JPA ????
 3) Hibernate uses [Dialect](https://docs.jboss.org/hibernate/stable/orm/javadocs/org/hibernate/dialect/Dialect.html) interface to mitigate databases differences. We should definitely be inspired by it.
 4) Types converters: support default for [basic types](https://docs.jboss.org/hibernate/orm/6.1/userguide/html_single/Hibernate_User_Guide.html#basic) and allow custom for user-defined classes (see [AttributeConverter](https://docs.jboss.org/hibernate/orm/6.1/userguide/html_single/Hibernate_User_Guide.html#basic-jpa-convert)). 
 Custom converters take precedence over default. 
